@@ -26,6 +26,38 @@ The last step adds git-tfs.exe to your path. If you download a package, you'll n
     git tfs fetch # gets latest from TF to the branch tfs/default
     git tfs shelve MY_AWESOME_CHANGES
 
+## Available commands / options
+
+This is the complete list of commands in the master branch on github.
+
+### Repository setup
+
+* [[bootstrap]] - not yet released
+* [[clone]] - since [[0.9]]
+* [[init]] - since [[0.9]]
+* [[quick-clone]] - since [[0.9]]
+
+### Pull from TFS
+
+* [[clone]] - since [[0.9]]
+* [[fetch]] - since [[0.9]]
+* [[pull]] - since [[0.9]]
+* [[quick-clone]] - since [[0.9]]
+
+### Push to TFS
+
+* [[checkin]] - since [[0.10]]
+* [[checkintool]] - since [[0.10]]
+* [[shelve]] - since [[0.9]]
+
+### Other
+
+* [[cleanup]] - since [[0.10]]
+* [[cleanup-workspaces]] - since [[0.10]]
+* [[diagnostics]] - since [[0.9]]
+* [[help]] - since [[0.9]]
+* [[verify]] - not yet released
+
 ## More information
 
 Check out the [[README|https://github.com/spraints/git-tfs#readme]].

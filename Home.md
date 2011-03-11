@@ -32,31 +32,31 @@ This is the complete list of commands in the master branch on github.
 
 ### Repository setup
 
-* [[bootstrap]] - not yet released
-* [[clone]] - since [[0.9]]
-* [[init]] - since [[0.9]]
-* [[quick-clone]] - since [[0.9]]
+* [[bootstrap]] - since [0.11](http://mattonrails.wordpress.com/2011/03/11/git-tfs-v0-11-0/)
+* [[clone]] - since 0.9
+* [[init]] - since 0.9
+* [[quick-clone]] - since 0.9
 
 ### Pull from TFS
 
-* [[clone]] - since [[0.9]]
-* [[fetch]] - since [[0.9]]
-* [[pull]] - since [[0.9]]
-* [[quick-clone]] - since [[0.9]]
+* [[clone]] - since 0.9
+* [[fetch]] - since 0.9
+* [[pull]] - since 0.9
+* [[quick-clone]] - since 0.9
 
 ### Push to TFS
 
-* [[checkin]] - since [[0.10]]
-* [[checkintool]] - since [[0.10]]
-* [[shelve]] - since [[0.9]]
+* [[checkin]] - since 0.10
+* [[checkintool]] - since 0.10
+* [[shelve]] - since 0.9
 
 ### Other
 
-* [[cleanup]] - since [[0.10]]
-* [[cleanup-workspaces]] - since [[0.10]]
-* [[diagnostics]] - since [[0.9]]
-* [[help]] - since [[0.9]]
-* [[verify]] - not yet released
+* [[cleanup]] - since 0.10
+* [[cleanup-workspaces]] - since 0.10
+* [[diagnostics]] - since 0.9
+* [[help]] - since 0.9
+* [[verify]] - since [0.11](http://mattonrails.wordpress.com/2011/03/11/git-tfs-v0-11-0/)
 
 ## More information
 

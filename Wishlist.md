@@ -5,3 +5,6 @@ Here are some things I'd like to do with git-tfs:
 * Try using [[nulltoken/libgit2sharp|https://github.com/nulltoken/libgit2sharp]] for git stuff
 * Clean up the object model.
 * Translate TFS branches into git branches.
+* Faster import (clone and/or quick-clone)
+  * git-fast-import?
+  * TFS get specific version, then add?

@@ -32,7 +32,7 @@ This is the complete list of commands in the master branch on github.
 
 ### Repository setup
 
-* [[bootstrap]] - since [0.11](http://mattonrails.wordpress.com/2011/03/11/git-tfs-v0-11-0/)
+* [[bootstrap]] - since [0.11][v0.11]
 * [[clone]] - since 0.9
 * [[init]] - since 0.9
 * [[quick-clone]] - since 0.9
@@ -56,10 +56,12 @@ This is the complete list of commands in the master branch on github.
 * [[cleanup-workspaces]] - since 0.10
 * [[diagnostics]] - since 0.9
 * [[help]] - since 0.9
-* [[verify]] - since [0.11](http://mattonrails.wordpress.com/2011/03/11/git-tfs-v0-11-0/)
+* [[verify]] - since [0.11][v0.11]
 
 ## More information
 
 Check out the [[README|https://github.com/spraints/git-tfs#readme]].
 
 If you're migrating a TFS server from 2008 or 2005 to 2010, you might want to [[Specify Alternate TFS URLs]].
+
+[v0.11]: http://mattonrails.wordpress.com/2011/03/11/git-tfs-v0-11-0/ "0.11 Release notes"

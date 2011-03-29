@@ -8,4 +8,4 @@ Here are some things I'd like to do with git-tfs:
 * Faster import (clone and/or quick-clone)
   * git-fast-import?
   * TFS get specific version, then add?
-* `git tfs pull` should check for dirty workspace before merging, or otherwise work more like a normal `git pull` for non-happy-path situations.
+* A more robust `git tfs pull` that checks for dirty workspace before merging, and generally works more like a normal `git pull` for non-happy-path situations.

@@ -24,6 +24,8 @@ The last step adds git-tfs.exe to your path. If you download a package, you'll n
     git tfs fetch # gets latest from TF to the branch tfs/default
     git tfs shelve MY_AWESOME_CHANGES
 
+git-tfs is designed to work outside of any existing TFS workspaces.
+
 ## Available commands / options
 
 This is the complete list of commands in the master branch on github.

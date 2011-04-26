@@ -12,4 +12,4 @@ Here are some things I'd like to do with git-tfs:
 * Faster import (clone and/or quick-clone)
   * git-fast-import?
   * TFS get specific version, then add?
-* A more robust `git tfs pull` that checks for dirty workspace before merging, and generally works more like a normal `git pull` for non-happy-path situations.
+* Config params to support a more concise notation for TFS server URLs and/or a default server URL.

@@ -48,6 +48,7 @@ This is the complete list of commands in the master branch on github.
 
 * [[checkin]] - since 0.10
 * [[checkintool]] - since 0.10
+* [[rcheckin]] - not in a release yet
 * [[shelve]] - since 0.9
 
 ### Other

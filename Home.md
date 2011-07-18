@@ -66,3 +66,5 @@ Check out the [[README|https://github.com/spraints/git-tfs#readme]].
 If you're migrating a TFS server from 2008 or 2005 to 2010, you might want to [[Specify Alternate TFS URLs]].
 
 [v0.11]: http://mattonrails.wordpress.com/2011/03/11/git-tfs-v0-11-0/ "0.11 Release notes"
+
+[[Example|http://sparethought.wordpress.com/2011/07/18/how-to-establish-git-central-repository-for-working-against-tfs-with-git-tfs-bridge/]] of setting up central git repository that tracks TFS automatically.

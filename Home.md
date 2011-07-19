@@ -67,4 +67,6 @@ If you're migrating a TFS server from 2008 or 2005 to 2010, you might want to [[
 
 [v0.11]: http://mattonrails.wordpress.com/2011/03/11/git-tfs-v0-11-0/ "0.11 Release notes"
 
+If you have questions or suggestions about how we could improve git-tfs you could go to [[google group|http://groups.google.com/group/git-tfs-dev]].
+
 [[Example|http://sparethought.wordpress.com/2011/07/18/how-to-establish-git-central-repository-for-working-against-tfs-with-git-tfs-bridge/]] of setting up central git repository that tracks TFS automatically.

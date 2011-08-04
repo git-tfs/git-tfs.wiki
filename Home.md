@@ -58,6 +58,7 @@ This is the complete list of commands in the master branch on github.
 * [[diagnostics]] - since 0.9
 * [[help]] - since 0.9
 * [[verify]] - since [0.11][v0.11]
+* [[autotag]] option - not in release yet
 
 ## More information
 

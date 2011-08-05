@@ -5,3 +5,6 @@ I would like to make it as easy as possible to contribute to git-tfs. Here are s
 **2. Check for issues.** There are a few issues that are low-hanging fruit. Feel free to pick them.
 
 **3. Ask questions.** Feel free to drop me a line, or ask a question over at the [google group](http://groups.google.com/group/git-tfs-dev/).
+
+Or, if you want to go above and beyond, it'd be awesome if you bought me a Windows PC, so I can improve upon this process:
+![Remote compilation process](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=TWF0dCBvbiBhIG1hYy0-Z2l0LXRmcyBvbiBnaXRodWI6IFB1c2gKAAcRLT5KZW5raW4AJgVXaW5kb3dzOiBOZXcgY29tbWl0IQoADhIAHhZCdWlsZAAZFQCBDw06IEZBSUwhCg&s=napkin)

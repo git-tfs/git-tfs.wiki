@@ -43,14 +43,14 @@ This is the complete list of commands in the master branch on github.
 * [[fetch]] - since 0.9
 * [[pull]] - since 0.9
 * [[quick-clone]] - since 0.9
-* [[unshelve]] - not in release yet
-* [[shelve-list]] - not in release yet
+* [[unshelve]] - since [[0.12]]
+* [[shelve-list]] - sinse [[0.12]]
 
 ### Push to TFS
 
 * [[checkin]] - since 0.10
 * [[checkintool]] - since 0.10
-* [[rcheckin]] - not in a release yet
+* [[rcheckin]] - since [[0.12]]
 * [[shelve]] - since 0.9
 
 ### Other
@@ -60,7 +60,7 @@ This is the complete list of commands in the master branch on github.
 * [[diagnostics]] - since 0.9
 * [[help]] - since 0.9
 * [[verify]] - since [0.11][v0.11]
-* [[autotag]] option - not in release yet
+* [[autotag]] option - since [[0.12]]
 
 ## More information
 
@@ -68,7 +68,7 @@ Check out the [[README|https://github.com/spraints/git-tfs#readme]].
 
 If you're migrating a TFS server from 2008 or 2005 to 2010, you might want to [[Specify Alternate TFS URLs]].
 
-[v0.11]: http://mattonrails.wordpress.com/2011/03/11/git-tfs-v0-11-0/ "0.11 Release notes"
+[v0.11]: http://mattonrails.wordpress.com/2011/03/11/git-tfs-0-11-0-release-notes/ "0.11 Release notes"
 
 If you have questions or suggestions about how we could improve git-tfs you could go to [[google group|http://groups.google.com/group/git-tfs-dev]].
 

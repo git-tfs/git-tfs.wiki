@@ -1,5 +1,5 @@
 v0.12.1
-=======
+-------
 - Fixed: 'TF14045: The identity MYDOMAIN\John Doe is not a recognized identity' (#76, #81)
 - Fixed: exception on unshelve if some items was renamed (#77)
 - Fixed: rare problem when TFS' mixed mode assemblies cannot be loaded correctly (#93)

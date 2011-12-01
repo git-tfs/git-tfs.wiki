@@ -7,7 +7,7 @@ Current version is 0.12.1. See [[change history]] for details.
 
 Either [[download a binary|https://github.com/spraints/git-tfs/downloads]], or build from source:
 
-    git clone git://github.com/spraints/git-tfs.git
+    git clone git://github.com/git-tfs/git-tfs.git
     cd git-tfs
     msbuild GitTfs.sln
     set PATH=%PATH%;%cd%\GitTfs\bin\Debug

@@ -32,7 +32,7 @@ The bootstrap command allows you to quickly configure a cloned git repository fo
     [user1] cd blah
     [user1] git remote add shared git@someplace:shared/repo.git
     [user1] git push shared master
-    [user2] git clone git@somplace:shared/repo.git
+    [user2] git clone git@someplace:shared/repo.git
     [user2] cd repo
     [user2] git tfs bootstrap
 

@@ -5,7 +5,7 @@ Current version is 0.12.1. See [[change history]] for details.
 
 ## Get git-tfs
 
-Either [[download a binary|https://github.com/spraints/git-tfs/downloads]], or build from source:
+Either [[download a binary|https://github.com/git-tfs/git-tfs/downloads]], or build from source:
 
     git clone git://github.com/git-tfs/git-tfs.git
     cd git-tfs
@@ -66,7 +66,7 @@ This is the complete list of commands in the master branch on github.
 
 ## More information
 
-Check out the [[README|https://github.com/spraints/git-tfs#readme]].
+Check out the [[README|https://github.com/git-tfs/git-tfs#readme]].
 
 If you're migrating a TFS server from 2008 or 2005 to 2010, you might want to [[Specify Alternate TFS URLs]].
 

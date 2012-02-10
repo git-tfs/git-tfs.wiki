@@ -35,14 +35,6 @@ The quick-clone command creates a new git repository, initialized from the last 
 			If specified, git-tfs will leave out the git-tfs-id: lines at the end of every
 				commit.
 
-		-p, --Password
-			(Type: Value required, Value Type:[String])
-			Password for TFS connection
-
-		-u, --Username
-			(Type: Value required, Value Type:[String])
-			Username for TFS connection
-
 		--ignore-regex
 			(Type: Value required, Value Type:[String])
 			If specified, git-tfs will not sync any paths that match this regular expression.

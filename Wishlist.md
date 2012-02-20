@@ -1,6 +1,6 @@
 Here are some things I'd like to do with git-tfs:
 
-* Figure out what 1.0 means and get there.
+* Figure out [[what 1.0 means]] and get there.
 * Merge other forks
   * non-default credentials (https://github.com/jhollingworth/git-tfs/commit/389aee4240630a1c30604d79e1194beaaa9a55bb)
   * no temp file (https://github.com/JamesDunne/git-tfs/commit/2524dc2700b2836721920e0a190aeabe894d7b8d) does this work faster? does it solve the 'large file' problem?

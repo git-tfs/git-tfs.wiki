@@ -2,6 +2,9 @@
 
 Checkins path of commits from last found TFS-commit to HEAD with comments provided for corresponding git commits. Preserves merge commits.
 
+## Features
+[[Special actions in commit messages]] can be inserted, to associate or resolve TFS work items.
+
 ## Synopsis
 
     Usage: git-tfs rcheckin [options]

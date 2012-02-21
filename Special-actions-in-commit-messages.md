@@ -6,8 +6,8 @@ to associate or resolve [TFS Work Items](http://msdn.microsoft.com/en-us/library
 ### Associating a work item
 
 A git commit message containing `git-tfs-work-item: <id> associate` will associate the changeset (generated
-as part of the [[rcheckin]] process) with work item #<id>
+as part of the [[rcheckin]] process) with work item #(id)
 
 ### Resolving a work item
 
-A git commit message containing `git-tfs-work-item: <id> resolve` will resolve work item #<id>
+A git commit message containing `git-tfs-work-item: <id> resolve` will resolve work item #(id)

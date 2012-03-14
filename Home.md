@@ -46,7 +46,7 @@ This is the complete list of commands in the master branch on github.
 * [[pull]] - since 0.9
 * [[quick-clone]] - since 0.9
 * [[unshelve]] - since [v0.12]
-* [[shelve-list]] - sinse [v0.12]
+* [[shelve-list]] - since [v0.12]
 
 ### Push to TFS
 

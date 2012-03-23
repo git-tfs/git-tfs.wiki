@@ -5,52 +5,24 @@ a TFS source tree
 
 ## Synopsis
 
-    Usage: git-tfs clone [options] tfs-url repository-path <git-repository-path>
-    where options are:
-    
-        -i, --id, --tfs-remote, --remote
-            (Type: Value required, Value Type:[String])
-            An optional remote ID, useful if this repository will track multiple TFS repositories.
-    
-        -d, --debug
-            (Type: Flag, Value Type:[Boolean])
-            Show lots of output.
-    
-        -H, -h, --help
-            (Type: Flag, Value Type:[Boolean])
-            ShowHelp
-    
-        -V, --version
-            (Type: Flag, Value Type:[Boolean])
-            ShowVersion
-        --shared
-            (Type: Value required, Value Type:[Object])
-            The --shared option to pass to git-init.
-    
-        --template
-            (Type: Value required, Value Type:[String])
-            The --template option to pass to git-init.
-        --ignore-regex
-            (Type: Value required, Value Type:[String])
-            If specified, git-tfs will not sync any paths that match this regular expression.
-    
-        --no-metadata
-            (Type: Flag, Value Type:[Boolean])
-            If specified, git-tfs will leave out the git-tfs-id: lines at the end of every commit.
-        --ignore-regex
-            (Type: Value required, Value Type:[String])
-            If specified, git-tfs will not sync any paths that match this regular expression.
-    
-        --no-metadata
-            (Type: Flag, Value Type:[Boolean])
-            If specified, git-tfs will leave out the git-tfs-id: lines at the end of every commit.
-        --fetch-all, --all
-            (Type: Flag, Value Type:[Boolean])
-            all
-    
-        -p, --parents
-            (Type: Flag, Value Type:[Boolean])
-            parents
+    Usage: git-tfs clone [options] tfs-url-or-instance-name repository-path <git-repository-path>
+      -h, -H, --help
+      -V, --version
+      -d, --debug                Show debug output about everything git-tfs does
+      -i, --tfs-remote, --remote, --id=VALUE
+                                 The remote ID of the TFS to interact with
+                                   default: default
+          --template=VALUE       Passed to git-init
+          --shared[=VALUE]       Passed to git-init
+          --ignore-regex=VALUE   a regex of files to ignore
+          --no-metadata          leave out the 'git-tfs-id:' tag in commit
+                                   messages
+                                   Use this when you're exporting from TFS and
+                                   don't need to put data back into TFS.
+      -u, --username=VALUE       TFS username
+      -p, --password=VALUE       TFS password
+          --all, --fetch-all
+          --parents
 
 ## Examples
 

@@ -13,3 +13,4 @@ Here are some things I'd like to do with git-tfs:
   * git-fast-import?
   * TFS get specific version, then add?
 * Config params to support a more concise notation for TFS server URLs and/or a default server URL.
+* A more nuanced fetch spec, similar to working directory specs from TFS.

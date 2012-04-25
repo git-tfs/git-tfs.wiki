@@ -68,6 +68,7 @@ This is the complete list of commands in the master branch on github.
 
 Check out the [[README|https://github.com/git-tfs/git-tfs#readme]].
 
+### Migrations 
 If you're migrating a TFS server from 2008 or 2005 to 2010, you might want to [[Specify Alternate TFS URLs]].
 
 [v0.11]: http://mattonrails.wordpress.com/2011/03/11/git-tfs-0-11-0-release-notes/ "0.11 Release notes"

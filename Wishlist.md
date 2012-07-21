@@ -10,8 +10,9 @@ Here are some things I'd like to do with git-tfs:
 * Clean up the object model.
 * Translate TFS branches into git branches.
 * Translate TFS labels into git tags.
-* Faster import (clone and/or quick-clone)
+* Faster import (clone and/or quick-clone) ([in progress](https://github.com/git-tfs/git-tfs/issues/173))
   * git-fast-import?
   * TFS get specific version, then add?
 * Config params to support a more concise notation for TFS server URLs and/or a default server URL.
 * A more nuanced fetch spec, similar to working directory specs from TFS.
+* Work in bare repositories.

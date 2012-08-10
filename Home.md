@@ -7,16 +7,16 @@ See [[change history]] for details.
 ## Get git-tfs
 
 Either [[download a binary|https://github.com/git-tfs/git-tfs/downloads]], or build from source:
-```powershell
+
     git clone git://github.com/git-tfs/git-tfs.git
     cd git-tfs
     msbuild GitTfs.sln
     set PATH=%PATH%;%cd%\GitTfs\bin\Debug
-```
+
 The last step adds git-tfs.exe to your path. If you download a package, you'll need to complete this step, too.
 
 ## Use git-tfs
-```powershell
+
     git tfs clone http://tfs:8080/tfs/DefaultCollection $/some_project
     # wait for a while, or, if you're impatient:
     git tfs quick-clone http://tfs:8080/tfs/DefaultCollection $/some_project
@@ -26,7 +26,7 @@ The last step adds git-tfs.exe to your path. If you download a package, you'll n
     # do work, just using git
     git tfs fetch # gets latest from TF to the branch tfs/default
     git tfs shelve MY_AWESOME_CHANGES
-```
+
 git-tfs is designed to work outside of any existing TFS workspaces.
 
 ## Available commands / options

@@ -1,5 +1,7 @@
 I would like to make it as easy as possible to contribute to git-tfs. Here are some places to look if you're interested in helping out:
 
+0. In your git-tfs clone, run `git config core.autocrlf true` so that all the line endings are unix line endings when you commit.
+
 **1. Read the source.** It's hopefully not that intimidating.
 
 **2. Check for issues.** There are a few issues that are low-hanging fruit. Feel free to pick them.

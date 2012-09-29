@@ -23,7 +23,7 @@ a TFS source tree
       -p, --password=VALUE       TFS password
           --all, --fetch-all
           --parents
-
+          --authors=VALUE        Path to an Authors file to map TFS users to Git users
 ## Examples
 
 ### Simple

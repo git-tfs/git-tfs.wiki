@@ -44,7 +44,7 @@ clone exes.
 
 With the parameter _--authors_, you could specify a file containing all the mapping of the TFS users to the git users. Each line describing a mapping following the syntax:
 
-    DISSRVTFS03\peter.pan = Peter Pan \<peter.pan@disney.com\>
+    DISSRVTFS03\peter.pan = Peter Pan <peter.pan@disney.com>
 
 The clone command will be :
 

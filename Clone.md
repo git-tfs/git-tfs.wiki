@@ -1,6 +1,6 @@
 ## Summary
 
-The clone command creates a new git repository, initialized from
+The `clone` command creates a new git repository, initialized from
 a TFS source tree
 
 ## Synopsis

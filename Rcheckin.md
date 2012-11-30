@@ -60,7 +60,7 @@ TFS can't see M and N, so in order to preserve commit messages in its history rc
 
 ### Rcheckin on a branch
 
-To checkins commits on the `myBranch` branch:
+To checkins commits on the `tfs/myBranch` branch:
 
     git tfs rchekin -i myBranch
 

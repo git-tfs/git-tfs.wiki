@@ -65,6 +65,8 @@ This is the complete list of commands in the master branch on github.
 * [[verify]] - since [0.11][v0.11]
 * [[autotag]] option - since [v0.12]
 
+* [[init-branch]] - not yet released
+
 ## More information
 
 Check out the [[README|https://github.com/git-tfs/git-tfs#readme]].

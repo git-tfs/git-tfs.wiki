@@ -36,6 +36,14 @@ To fetch all the changeset of the `myBranch` branch:
 
     git tfs fetch -i myBranch
 
+### Authentication
+
+For the use of parameters `--username` and `--password`, see the [[clone]] command.
+
+### Map TFS users to git users
+
+For the use of parameter `--authors`, see the [[clone]] command.
+
 ## See also
 
 * [[clone]]

@@ -40,6 +40,17 @@ clone exes.
 
     git tfs clone --ignore-regex=exe$ http://tfs:8080/tfs/DefaultCollection $/Project1
 
+### Map TFS users to git users
+
+With the parameter _--authors_, you could specify a file containing all the mapping of the TFS users to the git users. Each line describing a mapping following the syntax:
+
+    DISSRVTFS03\peter.pan = Peter Pan \<peter.pan@disney.com\>
+
+The clone command will be :
+
+    git tfs clone http://tfs:8080/tfs/DefaultCollection $/Project1 --authors="c:\project_file\authors.txt"
+
+
 ## See also
 
 * [[init]]

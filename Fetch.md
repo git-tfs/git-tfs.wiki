@@ -32,7 +32,7 @@ To fetch all the changeset of the `default` branch:
 
 ### Fetch from a branch
 
-To fetch all the changeset of the `myBranch` branch:
+To fetch all the changeset of the `tfs/myBranch` branch:
 
     git tfs fetch -i myBranch
 

@@ -33,6 +33,11 @@ into a new directory `Project1`, do this:
 
     git tfs clone http://tfs:8080/tfs/DefaultCollection $/Project1
 
+### Clone only the trunk (or a branch)
+Sometimes, it could be interesting to clone only a branch of a TFS repository (for exemple to extract only the trunk of your project and manage branches with [[init-branch]]. Then, do this (the clone will be done in the `MyProject1Directory` directory):
+
+    git tfs clone http://tfs:8080/tfs/DefaultCollection $/Project1/Trunk MyProject1Directory
+
 ### Excludes
 
 Let's say you want to clone `$/Project`, but you don't want to

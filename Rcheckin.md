@@ -3,7 +3,7 @@
 Checkins path of commits from last found TFS-commit to HEAD with comments provided for corresponding git commits. Preserves merge commits.
 
 ## Features
-[[Special actions in commit messages]] can be inserted, to associate or resolve TFS work items.
+[[Special actions in commit messages]] can be inserted, to associate or resolve TFS work items or override checkin policies.
 
 ## Synopsis
 
@@ -58,6 +58,12 @@ Comments on B, C and E are preserved. Comment on D will have following structure
 
 TFS can't see M and N, so in order to preserve commit messages in its history rcheckin formats messages in this way.
 
+### Rcheckin on a branch
+
+To checkins commits on the `myBranch` branch:
+
+    git tfs rchekin -i myBranch
+
 ## Internals
 
 Internally rcheckin takes from `rev-list --ancestry-path --first-parent tfs/default..HEAD` commit which is the closest derivative of tfs/default, checkins it to TFS, fetches newly checkined commit back and rebases HEAD's tail onto it. Then it repeats this process until no more commits in the ancestry-path. So, technically speaking you'll have new line of commits with same changes. It is important to know if you have some work based on some of commits being rcheckin-ed.
@@ -77,6 +83,8 @@ Due to nature of rebase and workflow described in 'Internals' section after B wi
        B <---------- M <--------- N
 
 Thus, commit B will stay in history as parent of M and equivalent commit B' will be fetched from TFS. It is confusing and hopefully will be fixed someday.
+
+
 
 ## See also
 

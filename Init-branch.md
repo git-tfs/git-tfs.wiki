@@ -1,6 +1,6 @@
 ## Summary
 
-The `init-branch_ command creates a git branch for an existing TFS branch (or all) and fetch all the changeset of the TFS branch.
+The `init-branch` command creates a git branch for an existing TFS branch (or all) and fetch all the changeset of the TFS branch.
 
 To use this command, you should have cloned only the trunk folder in TFS (and not the whole repository).
 

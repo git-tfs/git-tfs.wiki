@@ -37,6 +37,7 @@ Then use _init-branch_ like this :
 
 ### Init all the TFS branches
     git tfs init-branch --all
+This command init all the branches not already done and ignore existing ones.
 
 ### Init a branch with TFS2008
 

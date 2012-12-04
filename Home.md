@@ -24,8 +24,10 @@ The last step adds git-tfs.exe to your path. If you download a package, you'll n
     git log # shows your TF history, unless you did quick-clone
     tf history # error: no workspace
     # do work, just using git
-    git tfs fetch # gets latest from TF to the branch tfs/default
-    git tfs shelve MY_AWESOME_CHANGES
+    git tfs fetch # gets latest from TFS to the branch tfs/default
+    git tfs shelve MY_AWESOME_CHANGES # to shelve your changes
+    # or commit on TFS :
+    git tfs rcheckin
 
 git-tfs is designed to work outside of any existing TFS workspaces.
 

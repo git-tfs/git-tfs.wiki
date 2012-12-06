@@ -66,8 +66,7 @@ This is the complete list of commands in the master branch on github.
 * [[help]] - since 0.9
 * [[verify]] - since [0.11][v0.11]
 * [[autotag]] option - since [v0.12]
-
-* [[init-branch]] - not yet released
+* [[init-branch]] - since [v0.16]
 
 ## More information
 

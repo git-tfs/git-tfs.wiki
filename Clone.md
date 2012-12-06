@@ -1,7 +1,7 @@
 ## Summary
 
 The `clone` command creates a new git repository, initialized from
-a TFS source tree
+a TFS source tree and fetch all the changesets
 
 ## Synopsis
 

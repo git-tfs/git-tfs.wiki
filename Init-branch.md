@@ -55,7 +55,7 @@ For the use of parameter `--authors`, see the [[clone]] command.
 
 ## And Now...
 
-After that your branch is created, you should use the commands [[fetch]] and [[checkin]] or [[rcheckin]] with the parameter _-i_ to work with the TFS branch.
+After that your branch is created, you should use the commands [[fetch]] and [[checkin]] or [[rcheckin]] with the parameter `-i` to work with the TFS branch.
 
 ## See also
 

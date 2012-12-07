@@ -1,3 +1,35 @@
+v0.16.1
+-------
+
+- Fixed `git tfs unshelve` (broken in 0.16.0) (#253).
+
+[Full diff](https://github.com/git-tfs/git-tfs/compare/v0.16.0...v0.16.1)
+
+v0.16.0
+-------
+
+- [[init-branch]]!! (#232)
+- Faster clone (#226) and quick-clone.
+- Add `git tfs info` (#219)
+- Better metadata processing during rcheckin: remove the flags (#237), ignore whitespace (#238), add `git-tfs-force:` reason (#219).
+- Always use CRLF in TFS checkin comments (#239)
+- Checkin notes (#245)
+- Use authors file more, and save it so you don't have to tell git-tfs about it every time you need it. (#252)
+
+[Full diff](https://github.com/git-tfs/git-tfs/compare/v0.15.0...v0.16.0)
+
+v0.15.0
+-------
+
+- Use [libgit2sharp](https://github.com/libgit2/libgit2sharp).
+- Add default comment for shelves (#187)
+- Add support for files with international characters (#200)
+- Fix the mixed case problem (once and for all?) (#213)
+- Add support for authors file
+- Set up CI with [travis](http://travis-ci.org/git-tfs/git-tfs) and [teamcity](http://teamcity.codebetter.com/)
+
+[Full diff](https://github.com/git-tfs/git-tfs/compare/v0.14.0...v0.15.0)
+
 [v0.14.0](https://github.com/downloads/git-tfs/git-tfs/git-tfs-0.14.0.zip)
 -------
 - Fixed a bug in shelve (#133).

@@ -6,7 +6,7 @@ See [[change history]] for details.
 
 ## Get git-tfs
 
-Either [[download a binary|https://github.com/git-tfs/git-tfs/downloads]], or build from source:
+Either [[download a binary|https://github.com/git-tfs/git-tfs/downloads]], use [[Chocolatey|http://chocolatey.org/packages/gittfs]] or build from source:
 
     git clone git://github.com/git-tfs/git-tfs.git
     cd git-tfs

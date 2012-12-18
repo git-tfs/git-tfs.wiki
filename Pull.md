@@ -1,6 +1,6 @@
 ## Summary
 
-The `push` command fetch TFS changesets (like the `fecth` command) and merge the current branch with the commits fetched (creation of a merge commit).
+The `push` command fetch TFS changesets (like the `fetch` command) and merge the current branch with the commits fetched (creation of a merge commit).
 
 ## Synopsis
 

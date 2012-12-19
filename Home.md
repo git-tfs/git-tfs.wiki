@@ -61,6 +61,7 @@ This is the complete list of commands in the master branch on github.
 
 ### Other
 
+* [[info]]
 * [[cleanup]] - since 0.10
 * [[cleanup-workspaces]] - since 0.10
 * [[diagnostics]] - since 0.9

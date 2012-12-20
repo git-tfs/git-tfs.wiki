@@ -1,8 +1,10 @@
 [[git-tfs|http://git-tfs.com/]] is a two-way bridge between TFS and git, similar to git-svn.
 It fetches TFS commits into a git repository, and lets you push your updates back to TFS.
 
-The most recent version is 0.16.0, and it was released on 5 December 2012.
+The most recent version is 0.16.1.
 See [[change history]] for details.
+
+If you're having problems, check out the [[troubleshooting]] page.
 
 ## Get git-tfs
 

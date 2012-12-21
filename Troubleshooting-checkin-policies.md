@@ -25,7 +25,7 @@ git-tfs version 0.16.1.0 (TFS client library 11.0.0.0 (MS)) (32-bit)
 
 TFS client library 11 is VS 2012, 10 is VS 2010, and 9 is VS 2008.
 
-You can tell git-tfs to use a specific client library by setting the `GIT_TFS_CLIENT` environment variable to the version of Visual Studio you are using (e.g. `2010`). If you set this in the Environment Variables control panel, then git-tfs will use the specified client library in all future cmd windows that you open.
+You can tell git-tfs to use a specific client library by setting the `GIT_TFS_CLIENT` environment variable to the version of Visual Studio you are using (e.g. `2010`). If you set this in the Environment Variables control panel, then git-tfs will use the specified client library in all future cmd windows that you open. Don't forget to relaunch your console after setting the Environment Variable otherwise the old ones will be used.
 
 ## The checkin policies need to be registered.
 

@@ -43,6 +43,7 @@ This is the complete list of commands in the master branch on github.
 * [[clone]] - since 0.9
 * [[init]] - since 0.9
 * [[quick-clone]] - since 0.9
+* [[list-remote-branches]] - (not yet released)
 
 ### Pull from TFS
 

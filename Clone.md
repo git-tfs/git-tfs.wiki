@@ -65,6 +65,7 @@ The clone command will be :
 
 ## See also
 
+* [[list-remote-branches]]
 * [[init]]
 * [[fetch]]
 * [[quick-clone]]

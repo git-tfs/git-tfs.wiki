@@ -72,6 +72,13 @@ This is the complete list of commands in the master branch on github.
 * [[verify]] - since [0.11][v0.11]
 * [[autotag]] option - since [v0.12]
 
+## Contributing
+
+If you contribute patches, please set `core.autocrlf` to `true`. (`git config core.autocrlf true`)
+
+Contributions are always welcome. For more information about contributing,
+please see [Contributing page](http://github.com/git-tfs/git-tfs/wiki/Contributing).
+
 ## More information
 
 Check out the [[README|https://github.com/git-tfs/git-tfs#readme]].

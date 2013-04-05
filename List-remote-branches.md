@@ -29,7 +29,7 @@ To display all the remotes of a TFS server, do this:
 	 |
 	 +- $/project/branch3
 		|
-		+- $/project/branche-1
+		+- $/project/branch3-1
 		
 	Cloning root branches (marked by [*]) is recommended!
 

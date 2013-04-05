@@ -1,3 +1,27 @@
+
+v0.17.1
+-------
+
+- Fixed `git tfs clone` broken in some cases in 0.17 (#330)
+
+[Full diff](https://github.com/git-tfs/git-tfs/compare/v0.17.0...v0.17.1)
+
+
+v0.17.0
+-------
+
+- [[branch]]
+- [[labels]] (#256)
+- git tfs pull --rebase (#254)
+- git tfs clone --with-branches (#255)
+- unicode support (#204)
+- Use a custom workspace (#266)
+- Clean workspaces directory (#269)
+- Add a note on the commit to keep trace of the workitems (#276)
+- Remove orphan folders (except in specific cases) (#323)
+
+[Full diff](https://github.com/git-tfs/git-tfs/compare/v0.16.1...v0.17.0)
+
 v0.16.1
 -------
 

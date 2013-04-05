@@ -56,7 +56,7 @@ This is the complete list of commands in the master branch on github.
 * [[quick-clone]] - since 0.9
 * [[unshelve]] - since [v0.12]
 * [[shelve-list]] - since [v0.12]
-* [[init-branch]] - since v0.16
+* [[init-branch]] - since v0.16 ( prefer the [[branch]] command )
 
 ### Push to TFS
 
@@ -64,6 +64,12 @@ This is the complete list of commands in the master branch on github.
 * [[checkintool]] - since 0.10
 * [[rcheckin]] - since [v0.12]
 * [[shelve]] - since 0.9
+
+### Manage TFS branches
+
+* [[list-remote-branches]] - since 0.17
+* [[branch]] - since 0.17
+* [[init-branch]] - since v0.16 ( prefer the [[branch]] command )
 
 ### Other
 

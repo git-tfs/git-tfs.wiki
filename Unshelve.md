@@ -20,3 +20,8 @@ Unshelves a TFS shelveset into a Git branch.
 ### Create a branch from a shelveset under the defined TFS user
 
 `git tfs unshelve -u UserName MyShelvesetName MyBranch`
+
+## See also
+
+* [[shelve-list]]
+* [[shelve]]

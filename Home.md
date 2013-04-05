@@ -51,11 +51,11 @@ This is the complete list of commands in the master branch on github.
 
 ### Repository setup
 
-* [[bootstrap]] - since [0.11][v0.11]
-* [[clone]] - since 0.9
-* [[init]] - since 0.9
-* [[quick-clone]] - since 0.9
 * [[list-remote-branches]] - since 0.17
+* [[clone]] - since 0.9
+* [[quick-clone]] - since 0.9
+* [[bootstrap]] - since [0.11][v0.11]
+* [[init]] - since 0.9
 
 ### Pull from TFS
 
@@ -70,9 +70,9 @@ This is the complete list of commands in the master branch on github.
 
 ### Push to TFS
 
+* [[rcheckin]] - since [v0.12]
 * [[checkin]] - since 0.10
 * [[checkintool]] - since 0.10
-* [[rcheckin]] - since [v0.12]
 * [[shelve]] - since 0.9
 
 ### Manage TFS branches

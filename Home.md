@@ -19,20 +19,29 @@ The last step adds git-tfs.exe to your path. If you download a package, you'll n
 
 ## Use git-tfs
 
-    # [optional] find a repository path to clone
+    # [optional] find a repository path to clone :
     git tfs list-remote-branches http://tfs:8080/tfs/DefaultCollection
-    # clone the repository
+
+    # clone the whole repository (wait for a while...) :
     git tfs clone http://tfs:8080/tfs/DefaultCollection $/some_project
-    # wait for a while, or, if you're impatient:
+
+    # or, if you're impatient (only last changeset) :
     git tfs quick-clone http://tfs:8080/tfs/DefaultCollection $/some_project
+
     cd some_project
-    git log # shows your TF history, unless you did quick-clone
-    tf history # error: no workspace
-    # do work, just using git
-    git tfs fetch # gets latest from TFS to the branch tfs/default
-    git tfs shelve MY_AWESOME_CHANGES # to shelve your changes
-    # or commit on TFS :
+    git log # shows your TFS history, unless you did quick-clone
+    tf history # error: no workspace ;)
+
+    # [do work, do work, just using git], then...
+    # gets latest from TFS to the branch tfs/default :
+    git tfs fetch
+
+    # commit on TFS :
     git tfs rcheckin
+
+    # or shelve your changes :
+    git tfs shelve MY_AWESOME_CHANGES
+
 
 git-tfs is designed to work outside of any existing TFS workspaces.
 

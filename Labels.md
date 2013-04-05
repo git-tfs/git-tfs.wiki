@@ -1,6 +1,8 @@
 ## Summary
 
-The `labels` command fetch all the tfs labels
+The `labels` command fetch all the tfs labels.
+
+Note : Due to how TFS manage labels, this command fetch a lot of datas and could be quite long :(
 
 ## Synopsis
 

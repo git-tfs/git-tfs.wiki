@@ -57,6 +57,7 @@ This is the complete list of commands in the master branch on github.
 * [[unshelve]] - since [v0.12]
 * [[shelve-list]] - since [v0.12]
 * [[init-branch]] - since v0.16 ( prefer the [[branch]] command )
+* [[labels]] - since v0.17
 
 ### Push to TFS
 

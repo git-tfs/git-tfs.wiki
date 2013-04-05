@@ -1,8 +1,6 @@
 ## Summary
 
-The `branch` command creates a git branch for an existing TFS branch (or all) and fetch all the changeset of the TFS branch.
-
-To use this command, you should have cloned only the trunk folder in TFS (and not the whole repository). See [[clone]] command.
+The `branch` command permit to manage TFS branches. With this command, you can display, create, init, rename and delete branches.
 
 ## Synopsis
 	Usage: git-tfs branch
@@ -52,6 +50,36 @@ To use this command, you should have cloned only the trunk folder in TFS (and no
 	  -a, --authors=VALUE        Path to an Authors file to map TFS users to Git
 								   users## Examples
 
+## Display already init branches
+
+    git tfs branch
+
+## Display existing TFS branches
+
+### Display branches from the current repository
+
+    git tfs branch -r
+
+### Display branches of all the repositories
+    git tfs branch -r -all
+
+## Create a TFS branch
+
+First, checkout with git the revision from where you want to create the TFS branch. Then use the command :
+
+    git tfs branch $/Repository/ProjectBranchToCreate --comment="Creation of my branch"
+
+You will now have a TFS branch (called $/Repository/ProjectBranchToCreate ) with a first commit with a the comment specified. The local git remote with the same name 'ProjectBranchToCreate' is created.
+
+If you want to specify another name (but not recommended), use the command :
+
+    git tfs branch $/Repository/ProjectBranchToCreate myWishedRemoteName --comment="Creation of my branch"
+
+ The local git remote with the name 'myWishedRemoteName ' is created.
+
+## Init an existing TFS branches
+
+To use this command, you should have cloned only the trunk folder in TFS (and not the whole repository). See [[clone]] command.
 Suppose you have on TFS:
 
     A <- B <- C <- D <- E  $/Repository/ProjectTrunk
@@ -87,9 +115,18 @@ For the use of parameters `--username` and `--password`, see the [[clone]] comma
 
 For the use of parameter `--authors`, see the [[clone]] command.
 
-## And Now...
+## Rename a remote branch
 
-After that your branch is created, you should use the commands [[fetch]] and [[checkin]] or [[rcheckin]] with the parameter `-i` to work with the TFS branch.
+Note : It will not rename the TFS branch, just the local git remote.
+
+    git tfs branch --move oldTfsRemoteName newTfsRemoteName
+
+
+## Delete a remote branche
+
+Note : It will not delete the TFS branch, just the local git remote.
+
+    git tfs branch --delete tfsRemoteName
 
 ## See also
 

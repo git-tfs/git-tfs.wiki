@@ -38,6 +38,10 @@ Sometimes, it could be interesting to clone only a branch of a TFS repository (f
 
     git tfs clone http://tfs:8080/tfs/DefaultCollection $/Project1/Trunk MyProject1Directory
 
+### What repository path to clone?
+
+If you don't know exactly what repository path to clone, see [[list-remote-branches]] command to get a list of the existing repositories.
+
 ### Excludes
 
 Let's say you want to clone `$/Project`, but you don't want to

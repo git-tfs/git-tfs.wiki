@@ -50,7 +50,7 @@ The `branch` command permit to manage TFS branches. With this command, you can d
 	  -a, --authors=VALUE        Path to an Authors file to map TFS users to Git
 								   users## Examples
 
-## Display already init branches
+## Display already inited branches
 
     git tfs branch
 

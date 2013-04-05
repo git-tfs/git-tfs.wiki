@@ -59,3 +59,8 @@ Creates a TFS shelveset from a Git branch.
 ### Shelve a branch from a different remote
 
 `git tfs shelve MyShelveset OtherRemote/MyBranch`
+
+## See also
+
+* [[unshelve]]
+* [[shelve-list]]

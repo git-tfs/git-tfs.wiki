@@ -32,3 +32,8 @@ Lists the TFS shelvesets for the given or current user.
 ### List the sorted (by date) TFS shelvesets for the current TFS user.
 
 `git tfs shelve-list --sort=date`
+
+## See also
+
+* [[unshelve]]
+* [[shelve]]

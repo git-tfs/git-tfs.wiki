@@ -1,6 +1,6 @@
 ## Summary
 
-The `pull` command fetches TFS changesets (like the `fetch` command) and merges the current branch with the commits fetched (creation of a merge commit).
+The `pull` command fetches TFS changesets (like the `fetch` command) and merges (or rebase) the current branch with the commits fetched (creation of a merge commit or rebase all the commits).
 
 ## Synopsis
 
@@ -22,14 +22,19 @@ The `pull` command fetches TFS changesets (like the `fetch` command) and merges 
                                    don't need to put data back into TFS.
       -u, --username=VALUE       TFS username
       -p, --password=VALUE       TFS password
+      -r, --rebase               rebase your modifications on tfs changes
 
 ## Examples
 
 ### Simple
 
-To pull all the changeset of the `default` branch:
+To pull all the changesets of the `default` branch (and create a merge commit):
 
     git tfs pull
+
+To pull all the changesets of the `default` branch and rebase your modifications onto:
+
+    git tfs pull --rebase
 
 ### Fetch from a branch
 

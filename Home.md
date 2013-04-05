@@ -19,6 +19,9 @@ The last step adds git-tfs.exe to your path. If you download a package, you'll n
 
 ## Use git-tfs
 
+    # [optional] find a repository path to clone
+    git tfs list-remote-branches http://tfs:8080/tfs/DefaultCollection
+    # clone the repository
     git tfs clone http://tfs:8080/tfs/DefaultCollection $/some_project
     # wait for a while, or, if you're impatient:
     git tfs quick-clone http://tfs:8080/tfs/DefaultCollection $/some_project

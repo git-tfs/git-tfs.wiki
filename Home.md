@@ -4,7 +4,8 @@ It fetches TFS commits into a git repository, and lets you push your updates bac
 The most recent version is 0.17.1.
 See [[change history]] for details.
 
-If you're having problems, check out the [[troubleshooting]] page. And if you want to report an issue, read this [[manual|reporting issues]]
+If you're having problems, check out the [[troubleshooting]] page.
+And read [[how to report an issue|reporting issues]], before doing so ;)
 
 ## Get git-tfs
 

@@ -9,7 +9,7 @@ And read [[how to report an issue|reporting issues]], before doing so ;)
 
 ## Get git-tfs
 
-Either [[download a binary|https://github.com/git-tfs/git-tfs/downloads]], use [[Chocolatey|http://chocolatey.org/packages/gittfs]] or build from source:
+Either [[download a binary|http://git-tfs.com/]] ([[old versions|https://github.com/git-tfs/git-tfs/downloads]]), use [[Chocolatey|http://chocolatey.org/packages/gittfs]] or build from source:
 
     git clone git://github.com/git-tfs/git-tfs.git
     cd git-tfs

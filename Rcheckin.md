@@ -14,6 +14,8 @@ Checkins path of commits from last found TFS-commit to HEAD with comments provid
             (Type: Value required, Value Type:[String])
             An optional remote ID, useful if this repository will track multiple TFS repositories.
 
+        -A, --authors=VALUE        Path to an Authors file to map TFS users to Git users
+
         -d, --debug
             (Type: Flag, Value Type:[Boolean])
             Show lots of output.
@@ -62,7 +64,17 @@ TFS can't see M and N, so in order to preserve commit messages in its history rc
 
 To checkins commits on the `tfs/myBranch` branch:
 
-    git tfs rchekin -i myBranch
+    git tfs rcheckin -i myBranch
+
+### Rcheckin commits of other users
+
+_(feature in the source tree, not yet released)_
+
+You could check in commits of other users in TFS. To be able to do that, you must specify the path toward an author file with the option `--authors` which permit to match TFS users to git users. See [[clone]] command for more informations about the format.
+
+    git tfs rcheckin --authors="c:\path\to\authors.txt"
+
+Note : To be able to check in commits of other users, you should have a special right defined in TFS. To activate, Right click on the TFS project, then "Security..." and select "Allow" to the "Check in other user's changes" permission (CheckinOther). 
 
 ## Internals
 

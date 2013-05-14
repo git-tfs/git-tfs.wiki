@@ -29,6 +29,24 @@ You can tell git-tfs to use a specific client library by setting the `GIT_TFS_CL
 
 ## The checkin policies need to be registered.
 
-There are some cases where Visual Studio (especially VS2012) can find the checkin policy implementation, but git-tfs still can't. This can be solved by adding information about the checkin policy to the Windows registry. See #258 for a [[solution|https://github.com/git-tfs/git-tfs/issues/258#issuecomment-11247086]] to this problem.
+There are some cases where Visual Studio (especially VS2012) can find the checkin policy implementation, but git-tfs still can't. This can be solved by adding information about the checkin policy to the Windows registry.
+
+Depending of the version of Visual Studio (here VS2012), look for the registry key :
+
+    - for a 32bits system :
+    [HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\VisualStudio\11.0\TeamFoundation\SourceControl\Checkin Policies]
+
+    - for a 64bits system :
+    [HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\VisualStudio\11.0\TeamFoundation\SourceControl\Checkin Policies]
+ 
+If some of the values are not set, the pathes to the corresponding files should be specified. Depending to the install path of Visual Studio, you should specify this pathes :
+
+    - for "Microsoft.TeamFoundation.VersionControl.Controls" :
+    C:\Program Files (x86)\Microsoft Visual Studio 11.0\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Microsoft.TeamFoundation.VersionControl.Controls.dll
+
+    - for "Microsoft.TeamFoundation.Build.Controls" :
+    C:\Program Files (x86)\Microsoft Visual Studio 11.0\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Microsoft.TeamFoundation.Build.Controls.dll
+
+See #258 for a [[more informations|https://github.com/git-tfs/git-tfs/issues/258#issuecomment-11247086]] to this problem.
 
 (Note: this [[may be caused by running git-tfs as a 32-bit executable on some 64-bit systems|https://github.com/git-tfs/git-tfs/issues/258#issuecomment-11588802]].)

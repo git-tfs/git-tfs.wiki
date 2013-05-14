@@ -29,6 +29,6 @@ You can tell git-tfs to use a specific client library by setting the `GIT_TFS_CL
 
 ## The checkin policies need to be registered.
 
-There are some cases where Visual Studio can find the checkin policy implementation, but git-tfs still can't. This can be solved by adding information about the checkin policy to the Windows registry. See #258 for a [[solution|https://github.com/git-tfs/git-tfs/issues/258#issuecomment-11247086]] to this problem.
+There are some cases where Visual Studio (especially VS2012) can find the checkin policy implementation, but git-tfs still can't. This can be solved by adding information about the checkin policy to the Windows registry. See #258 for a [[solution|https://github.com/git-tfs/git-tfs/issues/258#issuecomment-11247086]] to this problem.
 
 (Note: this [[may be caused by running git-tfs as a 32-bit executable on some 64-bit systems|https://github.com/git-tfs/git-tfs/issues/258#issuecomment-11588802]].)

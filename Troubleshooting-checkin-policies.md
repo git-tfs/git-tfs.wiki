@@ -29,7 +29,7 @@ You can tell git-tfs to use a specific client library by setting the `GIT_TFS_CL
 
 ## The checkin policies need to be registered.
 
-There are some cases where Visual Studio (especially VS2012) can find the checkin policy implementation, but git-tfs still can't. This can be solved by adding information about the checkin policy to the Windows registry.
+There are some cases where Visual Studio can find the checkin policy implementation, but git-tfs still can't (especially VS2012 because a bug in the install of the TFS component). This can be solved by adding information about the checkin policy to the Windows registry.
 
 Depending of the version of Visual Studio (here VS2012), look for the registry key :
 
@@ -39,7 +39,7 @@ Depending of the version of Visual Studio (here VS2012), look for the registry k
     - for a 64bits system :
     [HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\VisualStudio\11.0\TeamFoundation\SourceControl\Checkin Policies]
  
-If some of the values are not set, the pathes to the corresponding files should be specified. Depending to the install path of Visual Studio, you should specify the pathes to the assemblies. Here for standard install of VS2012:
+If some of the values are not set, the paths to the corresponding files should be specified. Depending to the install path of Visual Studio, you should specify the paths to the assemblies. Here for standard install of VS2012:
 
     - for "Microsoft.TeamFoundation.Build.Controls" :
     C:\Program Files (x86)\Microsoft Visual Studio 11.0\Common7\IDE\PrivateAssemblies\Microsoft.TeamFoundation.Build.Controls.dll

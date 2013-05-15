@@ -39,13 +39,13 @@ Depending of the version of Visual Studio (here VS2012), look for the registry k
     - for a 64bits system :
     [HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\VisualStudio\11.0\TeamFoundation\SourceControl\Checkin Policies]
  
-If some of the values are not set, the pathes to the corresponding files should be specified. Depending to the install path of Visual Studio, you should specify this pathes :
-
-    - for "Microsoft.TeamFoundation.VersionControl.Controls" :
-    C:\Program Files (x86)\Microsoft Visual Studio 11.0\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Microsoft.TeamFoundation.VersionControl.Controls.dll
+If some of the values are not set, the pathes to the corresponding files should be specified. Depending to the install path of Visual Studio, you should specify the pathes to the assemblies. Here for standard install of VS2012:
 
     - for "Microsoft.TeamFoundation.Build.Controls" :
-    C:\Program Files (x86)\Microsoft Visual Studio 11.0\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\Microsoft.TeamFoundation.Build.Controls.dll
+    C:\Program Files (x86)\Microsoft Visual Studio 11.0\Common7\IDE\PrivateAssemblies\Microsoft.TeamFoundation.Build.Controls.dll
+
+    - for "Microsoft.TeamFoundation.VersionControl.Controls" :
+    C:\Program Files (x86)\Microsoft Visual Studio 11.0\Common7\IDE\PrivateAssemblies\Microsoft.TeamFoundation.VersionControl.Controls.dll
 
 See #258 for a [[more informations|https://github.com/git-tfs/git-tfs/issues/258#issuecomment-11247086]] to this problem.
 

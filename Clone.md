@@ -69,6 +69,12 @@ The clone command will be :
 Once the clone is done, the file is store in the `.git` folder (with the name git-tfs_authors) and used with later `fetch`. You could overwrite it by specifting another file (or go delete it).
 
 
+## After cloning a repository
+
+It is recommended, especially if the TFS repository is a big one, to run, after a clone :
+* a git garbage collect : `git gc`
+* a [[cleanup]] : `git tfs cleanup`
+
 ## See also
 
 * [[list-remote-branches]]

@@ -39,7 +39,7 @@ Depending of the version of Visual Studio (here VS2012), look for the registry k
     - for a 64bits system :
     [HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\VisualStudio\11.0\TeamFoundation\SourceControl\Checkin Policies]
  
-If some of the values are not set, the paths to the corresponding files should be specified. Depending to the install path of Visual Studio, you should specify the paths to the assemblies. Here for standard install of VS2012:
+If some of the values are not set, the paths to the corresponding files should be specified. You should  find and specify the paths to the assemblies. Here are the paths for a standard install of VS2012:
 
     - for "Microsoft.TeamFoundation.Build.Controls" :
     C:\Program Files (x86)\Microsoft Visual Studio 11.0\Common7\IDE\PrivateAssemblies\Microsoft.TeamFoundation.Build.Controls.dll

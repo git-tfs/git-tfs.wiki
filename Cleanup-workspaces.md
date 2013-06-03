@@ -1,1 +1,3 @@
-Clean up leftover TFS workspace mappings created by git-tfs (but this should never be the case).
+All documentation has moved to the
+[doc/](https://github.com/git-tfs/git-tfs/tree/master/doc/)
+directory of the repository.
